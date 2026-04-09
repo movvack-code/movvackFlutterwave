@@ -1,0 +1,675 @@
+[09-Apr-2026 12:48:28 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:48:28 UTC] URL: /verify-flutterwave.php
+[09-Apr-2026 12:48:28 UTC] Method: GET
+[09-Apr-2026 12:48:28 UTC] Params: {"mp_2cca34424fe0e8ad6897d354b9591c45_mixpanel":"{\"distinct_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$device_id\": \"19cd6869d621b992-087228e3a94617-1a525631-1aeaa0-19cd6869d621b992\",\"$current_url\": \"\/scripts12\/terminal\",\"is_root\": 1,\"server_operating_system\": \"AlmaLinux v8.10.0\",\"product_interface\": \"WHM\",\"product_locale\": \"en\",\"framework_js\": \"\",\"UUID\": \"5168526d-555a-4844-b14c-713877567a45\",\"company_id\": [\n    \"265\"\n],\"product_feature\": \"terminal\",\"is_nat\": 0,\"product_feature_group\": \"\",\"server_main_ip_is_private\": 0,\"analytics_distribution\": \"ULC\",\"server_main_ip\": \"187.77.179.51\",\"server_current_license_kind\": \"STANDARD\",\"product_trial_status\": \"true\",\"framework_css\": \"\",\"product_version\": \"134.0.10\",\"ACCOUNT_AGE\": 13,\"$user_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$initial_referrer\": \"https:\/\/server.movvack.com:2087\/\",\"$initial_referring_domain\": \"server.movvack.com:2087\"}","_ga":"GA1.1.1454998902.1741548698","_ga_9N7J7SDYYJ":"GS2.1.s1774296496$o54$g1$t1774296498$j58$l0$h0","cookie_consent_user_consent_token":"Bs4ed9uJz8An","cookie_consent_user_accepted":"true","PHPSESSID":"45b460db5fa96bbc21fe25af46d86212","isRatinaDisplay":"true","vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","perf_dv6Tr4n":"1","login_redirect_url_user":"\/rider_wallet.php","cookie_consent_level":"{\"strictly-necessary\":true,\"functionality\":true,\"tracking\":true,\"targeting\":true}","_ga_D6Z5GX3WJP":"GS2.1.s1775737753$o60$g1$t1775737779$j34$l0$h0"}
+[09-Apr-2026 12:48:28 UTC] PHP Warning:  include_once(../../../../common.php): failed to open stream: No such file or directory in /home/movvack/public_html/assets/libraries/webview/flutterwave/index_sdk.php on line 19
+[09-Apr-2026 12:48:28 UTC] PHP Warning:  include_once(): Failed opening '../../../../common.php' for inclusion (include_path='.:') in /home/movvack/public_html/assets/libraries/webview/flutterwave/index_sdk.php on line 19
+[09-Apr-2026 12:48:28 UTC] ✓ common.php loaded
+[09-Apr-2026 12:48:28 UTC] PHP Warning:  require_once(init.php): failed to open stream: No such file or directory in /home/movvack/public_html/assets/libraries/webview/flutterwave/index_sdk.php on line 30
+[09-Apr-2026 12:48:28 UTC] PHP Fatal error:  require_once(): Failed opening required 'init.php' (include_path='.:') in /home/movvack/public_html/assets/libraries/webview/flutterwave/index_sdk.php on line 30
+[09-Apr-2026 12:48:48 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:48:48 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php
+[09-Apr-2026 12:48:48 UTC] Method: GET
+[09-Apr-2026 12:48:48 UTC] Params: {"mp_2cca34424fe0e8ad6897d354b9591c45_mixpanel":"{\"distinct_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$device_id\": \"19cd6869d621b992-087228e3a94617-1a525631-1aeaa0-19cd6869d621b992\",\"$current_url\": \"\/scripts12\/terminal\",\"is_root\": 1,\"server_operating_system\": \"AlmaLinux v8.10.0\",\"product_interface\": \"WHM\",\"product_locale\": \"en\",\"framework_js\": \"\",\"UUID\": \"5168526d-555a-4844-b14c-713877567a45\",\"company_id\": [\n    \"265\"\n],\"product_feature\": \"terminal\",\"is_nat\": 0,\"product_feature_group\": \"\",\"server_main_ip_is_private\": 0,\"analytics_distribution\": \"ULC\",\"server_main_ip\": \"187.77.179.51\",\"server_current_license_kind\": \"STANDARD\",\"product_trial_status\": \"true\",\"framework_css\": \"\",\"product_version\": \"134.0.10\",\"ACCOUNT_AGE\": 13,\"$user_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$initial_referrer\": \"https:\/\/server.movvack.com:2087\/\",\"$initial_referring_domain\": \"server.movvack.com:2087\"}","_ga":"GA1.1.1454998902.1741548698","_ga_9N7J7SDYYJ":"GS2.1.s1774296496$o54$g1$t1774296498$j58$l0$h0","PHPSESSID":"45b460db5fa96bbc21fe25af46d86212","isRatinaDisplay":"true","vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","perf_dv6Tr4n":"1","login_redirect_url_user":"\/rider_wallet.php","_ga_D6Z5GX3WJP":"GS2.1.s1775737753$o60$g1$t1775737779$j34$l0$h0"}
+[09-Apr-2026 12:48:51 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:48:51 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php
+[09-Apr-2026 12:48:51 UTC] Method: GET
+[09-Apr-2026 12:48:51 UTC] Params: {"mp_2cca34424fe0e8ad6897d354b9591c45_mixpanel":"{\"distinct_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$device_id\": \"19cd6869d621b992-087228e3a94617-1a525631-1aeaa0-19cd6869d621b992\",\"$current_url\": \"\/scripts12\/terminal\",\"is_root\": 1,\"server_operating_system\": \"AlmaLinux v8.10.0\",\"product_interface\": \"WHM\",\"product_locale\": \"en\",\"framework_js\": \"\",\"UUID\": \"5168526d-555a-4844-b14c-713877567a45\",\"company_id\": [\n    \"265\"\n],\"product_feature\": \"terminal\",\"is_nat\": 0,\"product_feature_group\": \"\",\"server_main_ip_is_private\": 0,\"analytics_distribution\": \"ULC\",\"server_main_ip\": \"187.77.179.51\",\"server_current_license_kind\": \"STANDARD\",\"product_trial_status\": \"true\",\"framework_css\": \"\",\"product_version\": \"134.0.10\",\"ACCOUNT_AGE\": 13,\"$user_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$initial_referrer\": \"https:\/\/server.movvack.com:2087\/\",\"$initial_referring_domain\": \"server.movvack.com:2087\"}","_ga":"GA1.1.1454998902.1741548698","_ga_9N7J7SDYYJ":"GS2.1.s1774296496$o54$g1$t1774296498$j58$l0$h0","PHPSESSID":"45b460db5fa96bbc21fe25af46d86212","isRatinaDisplay":"true","vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","perf_dv6Tr4n":"1","login_redirect_url_user":"\/rider_wallet.php","_ga_D6Z5GX3WJP":"GS2.1.s1775737753$o60$g1$t1775737779$j34$l0$h0"}
+[09-Apr-2026 12:48:56 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:48:56 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php
+[09-Apr-2026 12:48:56 UTC] Method: GET
+[09-Apr-2026 12:48:56 UTC] Params: {"mp_2cca34424fe0e8ad6897d354b9591c45_mixpanel":"{\"distinct_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$device_id\": \"19cd6869d621b992-087228e3a94617-1a525631-1aeaa0-19cd6869d621b992\",\"$current_url\": \"\/scripts12\/terminal\",\"is_root\": 1,\"server_operating_system\": \"AlmaLinux v8.10.0\",\"product_interface\": \"WHM\",\"product_locale\": \"en\",\"framework_js\": \"\",\"UUID\": \"5168526d-555a-4844-b14c-713877567a45\",\"company_id\": [\n    \"265\"\n],\"product_feature\": \"terminal\",\"is_nat\": 0,\"product_feature_group\": \"\",\"server_main_ip_is_private\": 0,\"analytics_distribution\": \"ULC\",\"server_main_ip\": \"187.77.179.51\",\"server_current_license_kind\": \"STANDARD\",\"product_trial_status\": \"true\",\"framework_css\": \"\",\"product_version\": \"134.0.10\",\"ACCOUNT_AGE\": 13,\"$user_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$initial_referrer\": \"https:\/\/server.movvack.com:2087\/\",\"$initial_referring_domain\": \"server.movvack.com:2087\"}","_ga":"GA1.1.1454998902.1741548698","_ga_9N7J7SDYYJ":"GS2.1.s1774296496$o54$g1$t1774296498$j58$l0$h0","PHPSESSID":"45b460db5fa96bbc21fe25af46d86212","isRatinaDisplay":"true","vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","perf_dv6Tr4n":"1","login_redirect_url_user":"\/rider_wallet.php","_ga_D6Z5GX3WJP":"GS2.1.s1775737753$o60$g1$t1775737779$j34$l0$h0"}
+[09-Apr-2026 12:50:52 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:50:52 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+12%3A53%3A21&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+[09-Apr-2026 12:50:52 UTC] Method: GET
+[09-Apr-2026 12:50:52 UTC] Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 12:53:21","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"8c2de8b6c19594a9ce84fd35cfae5cdc"}
+[09-Apr-2026 12:51:21 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:51:21 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+12:53:21&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+[09-Apr-2026 12:51:21 UTC] Method: GET
+[09-Apr-2026 12:51:21 UTC] Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 12:53:21","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12"}
+[09-Apr-2026 12:59:23 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 12:59:23 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=TEST&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+[09-Apr-2026 12:59:23 UTC] Method: GET
+[09-Apr-2026 12:59:23 UTC] Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"TEST","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+[09-Apr-2026 13:00:34 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 13:00:34 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+13%3A03%3A03&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+[09-Apr-2026 13:00:34 UTC] Method: GET
+[09-Apr-2026 13:00:34 UTC] Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 13:03:03","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"d890e6fcc5dd0c3e6548e984a1245db0"}
+[09-Apr-2026 13:01:25 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 13:01:25 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=502693050edcef2164f30ebbccec09e91775724469&GeneralUserType=Driver&GeneralMemberId=28&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+13%3A03%3A53&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+[09-Apr-2026 13:01:25 UTC] Method: GET
+[09-Apr-2026 13:01:25 UTC] Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"502693050edcef2164f30ebbccec09e91775724469","GeneralUserType":"Driver","GeneralMemberId":"28","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 13:03:53","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"ae348d5bbaea5c2344592a803061f12f"}
+[09-Apr-2026 13:54:29 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 13:54:29 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php
+[09-Apr-2026 13:54:29 UTC] Method: GET
+[09-Apr-2026 13:54:29 UTC] Params: {"vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","PHPSESSID":"b9458bbb41230b58c0194e167e2e8a64","_ga":"GA1.1.436116359.1775061197","isRatinaDisplay":"true","cookie_consent_user_consent_token":"yFVdzO7rjfEh","cookie_consent_user_accepted":"true","__stripe_mid":"c73ac357-0212-40e7-ae4d-d2a7984f783606405b","cookie_consent_level":"{\"strictly-necessary\":true,\"functionality\":true,\"tracking\":true,\"targeting\":true}","_ga_D6Z5GX3WJP":"GS2.1.s1775742571$o33$g1$t1775742667$j60$l0$h0"}
+[09-Apr-2026 13:55:06 UTC] === PAYMENT REQUEST START ===
+[09-Apr-2026 13:55:06 UTC] URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=200&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&ePaymentOption=Card&vPayMethod=Instant&SYSTEM_TYPE=APP&vCurrentTime=2026-04-09+13%3A57%3A34&CUS_APP_TYPE=Ride-Delivery-UberX&CUS_PACKAGE_TYPE=SHARK&CUS_PARENT_UFX_CATID=0&iServiceId=12
+[09-Apr-2026 13:55:06 UTC] Method: GET
+[09-Apr-2026 13:55:06 UTC] Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"200","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","ePaymentOption":"Card","vPayMethod":"Instant","SYSTEM_TYPE":"APP","vCurrentTime":"2026-04-09 13:57:34","CUS_APP_TYPE":"Ride-Delivery-UberX","CUS_PACKAGE_TYPE":"SHARK","CUS_PARENT_UFX_CATID":"0","iServiceId":"12","PHPSESSID":"e46bd0db38ae59d0cc005aba061be794"}
+[09-Apr-2026 14:08:24 UTC] PHP Warning:  ini_set(): Cannot change zlib.output_compression - headers already sent in /home/movvack/public_html/assets/libraries/server_configurations_params.php on line 6
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:16:24
+URL: /verify-flutterwave.php
+Params: {"mp_2cca34424fe0e8ad6897d354b9591c45_mixpanel":"{\"distinct_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$device_id\": \"19cd6869d621b992-087228e3a94617-1a525631-1aeaa0-19cd6869d621b992\",\"$current_url\": \"\/scripts12\/terminal\",\"is_root\": 1,\"server_operating_system\": \"AlmaLinux v8.10.0\",\"product_interface\": \"WHM\",\"product_locale\": \"en\",\"framework_js\": \"\",\"UUID\": \"5168526d-555a-4844-b14c-713877567a45\",\"company_id\": [\n    \"265\"\n],\"product_feature\": \"terminal\",\"is_nat\": 0,\"product_feature_group\": \"\",\"server_main_ip_is_private\": 0,\"analytics_distribution\": \"ULC\",\"server_main_ip\": \"187.77.179.51\",\"server_current_license_kind\": \"STANDARD\",\"product_trial_status\": \"true\",\"framework_css\": \"\",\"product_version\": \"134.0.10\",\"ACCOUNT_AGE\": 13,\"$user_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$initial_referrer\": \"https:\/\/server.movvack.com:2087\/\",\"$initial_referring_domain\": \"server.movvack.com:2087\"}","_ga":"GA1.1.1454998902.1741548698","_ga_9N7J7SDYYJ":"GS2.1.s1774296496$o54$g1$t1774296498$j58$l0$h0","cookie_consent_user_consent_token":"Bs4ed9uJz8An","cookie_consent_user_accepted":"true","PHPSESSID":"45b460db5fa96bbc21fe25af46d86212","isRatinaDisplay":"true","vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","perf_dv6Tr4n":"1","login_redirect_url_user":"\/rider_wallet.php","cookie_consent_level":"{\"strictly-necessary\":true,\"functionality\":true,\"tracking\":true,\"targeting\":true}","_ga_D6Z5GX3WJP":"GS2.1.s1775737753$o60$g1$t1775737779$j34$l0$h0"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+[09-Apr-2026 14:16:24 UTC] PHP Warning:  ini_set(): Cannot change zlib.output_compression - headers already sent in /home/movvack/public_html/assets/libraries/server_configurations_params.php on line 6
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: 
+  GeneralMemberId: 
+  GeneralUserType: 
+  Amount: 1
+  Session ID: ...
+
+[STEP 6] Validating session...
+  ✗ SESSION VALIDATION FAILED
+    tSessionId empty: YES
+    GeneralMemberId empty: YES
+    GeneralUserType empty: YES
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:17:33
+URL: /verify-flutterwave.php
+Params: {"mp_2cca34424fe0e8ad6897d354b9591c45_mixpanel":"{\"distinct_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$device_id\": \"19cd6869d621b992-087228e3a94617-1a525631-1aeaa0-19cd6869d621b992\",\"$current_url\": \"\/scripts12\/terminal\",\"is_root\": 1,\"server_operating_system\": \"AlmaLinux v8.10.0\",\"product_interface\": \"WHM\",\"product_locale\": \"en\",\"framework_js\": \"\",\"UUID\": \"5168526d-555a-4844-b14c-713877567a45\",\"company_id\": [\n    \"265\"\n],\"product_feature\": \"terminal\",\"is_nat\": 0,\"product_feature_group\": \"\",\"server_main_ip_is_private\": 0,\"analytics_distribution\": \"ULC\",\"server_main_ip\": \"187.77.179.51\",\"server_current_license_kind\": \"STANDARD\",\"product_trial_status\": \"true\",\"framework_css\": \"\",\"product_version\": \"134.0.10\",\"ACCOUNT_AGE\": 13,\"$user_id\": \"5168526d-555a-4844-b14c-713877567a45\",\"$initial_referrer\": \"https:\/\/server.movvack.com:2087\/\",\"$initial_referring_domain\": \"server.movvack.com:2087\"}","_ga":"GA1.1.1454998902.1741548698","_ga_9N7J7SDYYJ":"GS2.1.s1774296496$o54$g1$t1774296498$j58$l0$h0","cookie_consent_user_consent_token":"Bs4ed9uJz8An","cookie_consent_user_accepted":"true","PHPSESSID":"45b460db5fa96bbc21fe25af46d86212","isRatinaDisplay":"true","vUserDeviceTimeZone":"Africa\/Accra","ServiceName":"null","perf_dv6Tr4n":"1","login_redirect_url_user":"\/rider_wallet.php","cookie_consent_level":"{\"strictly-necessary\":true,\"functionality\":true,\"tracking\":true,\"targeting\":true}","_ga_D6Z5GX3WJP":"GS2.1.s1775737753$o60$g1$t1775737779$j34$l0$h0"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+[09-Apr-2026 14:17:33 UTC] PHP Warning:  ini_set(): Cannot change zlib.output_compression - headers already sent in /home/movvack/public_html/assets/libraries/server_configurations_params.php on line 6
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: 
+  GeneralMemberId: 
+  GeneralUserType: 
+  Amount: 1
+  Session ID: ...
+
+[STEP 6] Validating session...
+  ✗ SESSION VALIDATION FAILED
+    tSessionId empty: YES
+    GeneralMemberId empty: YES
+    GeneralUserType empty: YES
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:17:56
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"Payload needs 3DES-24 Encryption"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: Payload needs 3DES-24 Encryption
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:20:34
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:42:39
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:43:43
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:46:44
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+Payload JSON: {"tx_ref":"tx-1775746004-8224","amount":"40.00","currency":"GHS","narration":"Added money to wallet","meta":{"iMemberId":"50","UserType":"Passenger","PAGE_TYPE":"WALLET_MONEY_ADD"},"customer":{"email":"koodexlab@gmail.com","name":"kojo"},"payment_options":["card","account","ussd","qr","mobilemoneyghana","mobilemoneyrwanda","mobilemoneyug","mobilemoneytanzania","mobilemoneyfranco"]}
+Secret Key (first 20 chars): FLWSECK_TEST-dda07f5...
+Secret Key Length: 47
+Derived Encryption Key (24 chars): 4a8cdc4a71973eab034cb3-X
+Encryption successful. Encoded length: 524
+Encrypted payload: GBut9eguPJuqW87DVlddMhQzjw0mhMgolG0l2omOeUKatSuOFI...
+Request attempt 1 to: https://api.flutterwave.com/v3/charges?type=card
+HTTP Code: 400
+Response: {"status":"error","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key","data":null}
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:57:24
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+Payload JSON: {"tx_ref":"tx-1775746644-6143","amount":"40.00","currency":"GHS","narration":"Added money to wallet","meta":{"iMemberId":"50","UserType":"Passenger","PAGE_TYPE":"WALLET_MONEY_ADD"},"customer":{"email":"koodexlab@gmail.com","name":"kojo"},"payment_options":["card","account","ussd","qr","mobilemoneyghana","mobilemoneyrwanda","mobilemoneyug","mobilemoneytanzania","mobilemoneyfranco"]}
+Secret Key (first 20 chars): FLWSECK_TEST-dda07f5...
+Secret Key Length: 47
+Derived Encryption Key (24 chars): 4a8cdc4a71973eab034cb3-X
+Encryption successful. Encoded length: 524
+Encrypted payload: GBut9eguPJuqW87DVlddMtapW7ZZoh9hzFm7yFwMYrK9uz6dXh...
+Request attempt 1 to: https://api.flutterwave.com/v3/charges?type=card
+HTTP Code: 400
+Response: {"status":"error","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key","data":null}
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key
+
+
+================================================================================
+NEW REQUEST - 2026-04-09 14:58:03
+URL: /assets/libraries/webview/flutterwave/index_sdk.php?PAGE_TYPE=WALLET_MONEY_ADD&AMOUNT=40&tSessionId=6578de780372101683099caf22a276a61775724674&GeneralUserType=Passenger&GeneralMemberId=50&iServiceId=12
+Params: {"PAGE_TYPE":"WALLET_MONEY_ADD","AMOUNT":"40","tSessionId":"6578de780372101683099caf22a276a61775724674","GeneralUserType":"Passenger","GeneralMemberId":"50","iServiceId":"12"}
+================================================================================
+
+[STEP 1] Finding correct paths...
+  Base path: /home/movvack/public_html/assets/libraries/webview/flutterwave
+  Public HTML: /home/movvack/public_html
+
+[STEP 2] Including common.php...
+  ✓ common.php loaded successfully
+
+[STEP 3] Including init.php...
+  ✓ init.php loaded successfully
+
+[STEP 4] Including DataHelper...
+
+[STEP 5] Extracting request parameters...
+  PageType: WALLET_MONEY_ADD
+  GeneralMemberId: 50
+  GeneralUserType: Passenger
+  Amount: 40
+  Session ID: 6578de78037210168309...
+
+[STEP 6] Validating session...
+  ✓ Session validation passed
+
+[STEP 7] Fetching user data...
+  User Type: Passenger
+  User data found: YES
+  ✓ User validation passed
+
+[STEP 8] Getting language labels...
+  Language: EN
+  ✓ Language labels fetched
+  User Currency: GHS
+
+[STEP 9] Determining payment description...
+  Description: Added money to wallet
+
+[STEP 10] Getting currency data...
+  ✓ Currency data retrieved
+  Currency Symbol: ₵
+  User Currency Ratio: 1.0000
+
+[STEP 11] Getting default currency...
+  Default Currency: GHS
+  Default Currency Ratio: 1.0000
+
+[STEP 12] Checking currency conversion...
+  Converting currency for: WALLET_MONEY_ADD
+  Original Amount: 40 GHS
+  After user ratio conversion: 40
+  After default ratio conversion: 40
+  Final Amount: 40 GHS
+
+[STEP 13] Building payment data...
+  Payment Data: {"amount":40,"vCurrency":"GHS","description":"Added money to wallet","iMemberId":"50","UserType":"Passenger","iOrderId":"","iTripId":"0","PAGE_TYPE":"WALLET_MONEY_ADD","customer_email":"koodexlab@gmail.com","customer_name":"kojo"}
+
+[STEP 14] Preparing output...
+
+[STEP 15] Loading FlutterwavePayment class...
+  ✓ FlutterwavePayment class loaded
+
+[STEP 16] Instantiating FlutterwavePayment...
+  ✓ FlutterwavePayment instantiated
+
+[STEP 17] Executing payment...
+Payload JSON: {"tx_ref":"tx-1775746684-6468","amount":"40.00","currency":"GHS","narration":"Added money to wallet","meta":{"iMemberId":"50","UserType":"Passenger","PAGE_TYPE":"WALLET_MONEY_ADD"},"customer":{"email":"koodexlab@gmail.com","name":"kojo"},"payment_options":["card","account","ussd","qr","mobilemoneyghana","mobilemoneyrwanda","mobilemoneyug","mobilemoneytanzania","mobilemoneyfranco"]}
+Secret Key (first 20 chars): FLWSECK_TEST-dda07f5...
+Secret Key Length: 47
+Derived Encryption Key (24 chars): 4a8cdc4a71973eab034cb3-X
+Encryption successful. Encoded length: 524
+Encrypted payload: GBut9eguPJuqW87DVlddMuV9c5PPpb/BvrvV6qScHGtg/xug0/...
+Request attempt 1 to: https://api.flutterwave.com/v3/charges?type=card
+HTTP Code: 400
+Response: {"status":"error","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key","data":null}
+  ✓ Payment execution completed
+  Result: {"Action":"0","status":"failed","message":"An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key"}
+
+[STEP 18] Handling payment result...
+  ✗ PAYMENT FAILED: An error occurred while attempting to decrypt payload. Please ensure the encryption key used was generated using the passed secret key
